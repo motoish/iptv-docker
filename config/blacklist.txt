@@ -1,0 +1,34 @@
+# 这是接口黑名单列表，符合关键字的接口将被拦截，一个关键字一行
+# This is the interface blacklist list, the interface matching the keyword will be blocked, one keyword line
+/audio/
+bxtv.3a.ink
+
+# 插播电视购物广告的美国机房转发源 (Guovin/iptv-api#1422)
+38.75.136.137
+63.141.230.178
+207.56.13.146
+173.208.212.130
+204.12.221.218
+198.204.228.26
+69.30.245.50
+198.204.240.250
+107.150.60.122
+74.91.26.218
+192.151.150.154
+
+# 串台或非直播点播源 (Guovin/iptv-api#1422)
+live.zohi.tv/video/s10001-fztv-3/index.m3u8
+txmov2.a.kwimgs.com
+jy.bhzz.today
+app.kds666.top
+
+# 手动屏蔽
+110.40.170.5
+120.220.76.78
+112.123.243.37
+
+# 电台或404
+zby.lskk.top
+45.192.97.170
+playtv-live.ifeng.com
+satellitepull.cnr.cn
