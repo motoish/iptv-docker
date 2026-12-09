@@ -22,11 +22,21 @@ txmov2.a.kwimgs.com
 jy.bhzz.today
 app.kds666.top
 mg.cttv.vip
+live.264788.xyz
 
 # 手动屏蔽
 110.40.170.5
 120.220.76.78
 112.123.243.37
+110.72.84.47
+35.79.185.129
+222.169.85.8
+yncbn.ks-cdn.gitv.tv
+61.221.215.25
+raw.githubusercontent.com/ChiSheng9/iptv
+jdshipin.com
+live.catvod.com
+live.corusdigitaldev.com
 
 # 电台或404
 zby.lskk.top
