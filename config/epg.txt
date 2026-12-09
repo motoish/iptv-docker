@@ -3,6 +3,7 @@
 # 说明：以下地址均采用 .xml.gz 压缩格式，兼顾覆盖面与加载速度
 
 # 大陆（央视 / 卫视 / 地方台）
+https://raw.githubusercontent.com/mytv-android/myEPG/master/output/epg.gz
 https://epg.112114.xyz/pp.xml.gz
 https://epg.zsdc.eu.org/t.xml.gz
 https://epg.pw/xmltv/epg_CN.xml.gz
