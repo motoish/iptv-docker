@@ -205,9 +205,9 @@ Astro欢喜台,ASTRO欢喜台,ASTRO 欢喜 *b,astro欢喜,Astro 欢喜台,Astr�
 民视综艺,民視綜藝,[BD]民視綜藝,民视综艺台
 梦工厂动漫,夢工廠動漫,DreamWorks梦工厂动画,DreamWorks,梦工厂动画,dreamworks梦工厂动画
 澳视澳门,澳視澳門,澳视澳门Pdtv,TDM Ou Mun Macau,TDM Ou Mun-Macau,备用源1:澳视澳门,备用源2:澳视澳门,TDM Ou Mun,澳门澳门Macau,澳門-MACAU,澳门Macau,澳门-MACAU,MACAU,澳门mac台
-澳视卫星,澳視衛星,澳视卫星Pdtv,备用源1:澳视卫星,备用源2:澳视卫星,TDM-Macau Satellite,TDMMacauSatellite
+澳视卫星,澳視衛星,澳视卫星Pdtv,备用源1:澳视卫星,备用源2:澳视卫星,TDM-Macau Satellite,TDMMacauSatellite,澳门-Macau
 澳门综艺,澳門綜藝,澳门综艺Pdtv,TDM Entertainment,综艺Pdtv
-澳门莲花,澳门莲花
+澳门莲花,澳门莲花卫视,莲花卫视
 CHU,CHU综合,CHU综合Pdtv
 CH5,CH5综合,Channel 5,[BD]channel 5,CH5综合Pdtv
 CH8,CH8综合,Channel 8,[BD]channel 8,CH8综合Pdtv
@@ -2091,9 +2091,9 @@ Z频道,zchannel,z频道
 澜湄国际,澜湄国际卫视,云南澜湄频道,云南澜湄
 澳亚卫视,澳亞衛視
 澳视体育,澳视
-澳视葡文,澳视葡文
+澳视葡文,澳视葡语
 澳视葡语,澳视葡语台,Canal Macau,澳门Canal Macau,CanalMacau
-澳视资讯,澳视资讯
+澳视资讯,澳门资讯
 澳门体育,澳門體育,TDM Sports,澳门体育Pdtv,体育Pdtv
 濮阳新闻综合,濮阳新闻综合频道,濮阳电视台新闻综合频道,濮阳电视台新闻综合
 灌阳新闻综合,灌阳电视台,灌阳频道

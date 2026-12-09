@@ -1,3 +1,8 @@
+# akiralereal/iptv 精选与海外源
+https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u
+https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u
+https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u
+
 # 常用综合 / IPv4 源
 https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
