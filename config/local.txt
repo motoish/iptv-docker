@@ -4,24 +4,9 @@
 # The local source list, one line per source, format: channel name, interface address
 # Support setting whitelist: add $! after the interface
 # If there are multiple local source files, you can create a local directory under the config directory for storage, supporting txt/m3u file formats
-# 广东
-梅州客家生活,https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8
-
-# 福建
-福州综合,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
-石狮新闻综合,https://live-new.chinashishi.net/SSTV/sd/live.m3u8
-
-# 江苏（南京直连备用）
-南京新闻综合,https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-南京教育科技,https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-南京十八·生活,https://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8
-南京文旅纪录,https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 
 # 内蒙古（直连备用）
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-内蒙古蒙古语文化频道,http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 
 # 澳门 TDM
 澳视澳门,https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8
@@ -30,30 +15,3 @@
 澳视资讯,https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 澳门综艺,https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 澳视卫星,https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
-
-# 四川地市
-绵阳新闻综合,http://fjgcl.myxwcm.cn/live/9ff5a9b001971000b986a10c00000000/playlist.m3u8
-泸州新闻综合,https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
-泸州科教生活,https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
-遂宁综合,https://szyplaytv.snxw.com/live/xwzh/playlist.m3u8
-内江综合,https://njzb.scnj.tv/hls_njtv_direct/1.m3u8
-达州新闻综合,https://m3u8channel.dzrm.cn/nmip-media/channellive/channel104234/playlist.m3u8
-达州文化生活,https://m3u8channel.dzrm.cn/nmip-media/channellive/channel104727/playlist.m3u8
-达州通川,https://m3u8channel.dzrm.cn/nmip-media/channellive/channel105011/playlist.m3u8
-巴中综合,https://livetv.bzitv.cn/live/260315BZTVlive1001/hls.m3u8
-巴中文旅生活,https://livetv.bzitv.cn/live/260613BZTVlive1002/hls.m3u8
-甘孜综合,https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
-阿坝新闻综合,https://apppull.aba-news.com.cn/live/be5325350190100009f6751d00000000/playlist.m3u8
-阿坝藏语综合,https://apppull.aba-news.com.cn/live/be57fb5401901000b611a82100000000/playlist.m3u8
-广元新闻综合,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
-宜宾新闻综合,https://aliplay.yibinrm.cn/live/1.m3u8
-宜宾科教文旅,https://aliplay.yibinrm.cn/live/2.m3u8
-凉山新闻综合,https://tvlive.i0834.cn/nmip-media/channellive/channel114103/playlist.m3u8
-凉山彝语综合,https://tvlive.i0834.cn/nmip-media/channellive/channel115044/playlist.m3u8
-雅安新闻综合,http://m3u8channel.yunxya.com/nmip-media/channellive/channel100966/playlist.m3u8
-乐山新闻综合,http://pwpull.leshan.cn/live/21609091019110008654ed1a00000000/playlist.m3u8
-眉山综合,http://mspull.scmstv.cn/live/4c0403ef019d1000d9803a5e00000000/playlist.m3u8
-资阳新闻综合,https://zytvpull.zyrb.com.cn/live/sobeystream_1752554871.m3u8
-德阳新闻综合,https://zb.dywang.cn/live/xwpd.m3u8
-攀枝花新闻综合,https://pzhlive.pzhxinwen.cn/pzhxw/pzh_xw.m3u8
-南充综合,https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8
