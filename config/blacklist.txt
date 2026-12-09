@@ -21,6 +21,7 @@ live.zohi.tv/video/s10001-fztv-3/index.m3u8
 txmov2.a.kwimgs.com
 jy.bhzz.today
 app.kds666.top
+mg.cttv.vip
 
 # 手动屏蔽
 110.40.170.5
