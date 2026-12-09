@@ -11,7 +11,8 @@ https://epg.pw/xmltv/epg_CN.xml.gz
 https://epg.pw/xmltv/epg_HK.xml.gz
 https://epg.pw/xmltv/epg_TW.xml.gz
 
-# 新加坡 / 马来西亚 / 精选国际频道
+# 新加坡 / 马来西亚 / 日本 / 精选国际频道
 https://epg.pw/xmltv/epg_SG.xml.gz
 https://epg.pw/xmltv/epg_MY.xml.gz
+https://epg.pw/xmltv/epg_JP.xml.gz
 https://epg.pw/xmltv/epg_lite.xml.gz
