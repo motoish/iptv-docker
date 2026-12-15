@@ -59,8 +59,6 @@ CGTN俄语,CGTN俄罗斯语,cgtnrussian,cgtn俄语,CGTN Russian,CGTN Pусски
 北京卫视,北京卫视4K,北京卫视4K超高清,北京衛視,北京卫视高清,北京卫视 高清,北京卫视 8m1080,[BD]北京卫视高清,[BD]北京卫视 8m1080,[BD]北京卫视 高清,北京卫视HD,[BD]北京卫视,北京卫视高清 1080P,北京卫视HD 1080P,北京卫视4k,北京卫视超高清,北京卫视4K 4K,北京卫视4K-25P,北京卫视4K25,北京卫视4K50,北京卫视hd,北京淘baby,BRTV北京卫视,北京卫视频晴,北京卫视HEVC,北京卫视_HEVC,BRTV_北京卫视_,Beijing Satellite TV,BRTV 北京卫视 (1080p),BRTV_北京卫视_(1080p),北京卫视SD,北京卫视咪咕,北京卫视4k超,北京卫视4K超,BRTV 北京卫视,BRTV 北京卫视 [Not 24/7]
 凤凰中文,凤凰卫视中文台,鳳凰衛視中文,鳳凰中文,鳳凰中文台,凤凰卫视中文,[BD]鳳凰衛視中文,[BD]凤凰中文,[BD]凤凰卫视中文,凤凰中文Pdtv,凤凰中文hd,凤凰中文台,凤凰卫视,鳳凰衛視中文台,凤凰中文频晴,Phoenix Chinese Channel,凤凰卫视 中文台,凤凰卫视频陆,凤凰中文ipv6
 
-无线新闻台,無綫新聞台,無線新聞台,无线新闻,TVB无线新闻,TVB无线新闻台,[BD]無線新聞台高清,[BD]無線新聞,[BD]无线新闻,无线新闻Pdtv,无线新闻台2,b无线,tvb无线新闻台,re:^无线新闻\s*\(.*?\).*$,TVB News,TVB無綫新聞,TVB無綫新聞台,无线新闻频晴,无线新闻高码,无线新闻频伍,无线新闻频陆,TVB新闻台,TVB-news,TVB无线新闻H.265,TVB無線新聞,TVB News Channel,TVB NEWS,TVB 无线新闻台,TVB无线新闻（备用）,TVB无线新闻 H.265,TVB无线新闻(备用)
-
 港台电视 31,re:(?i)^\s*(?:RTHK[-\s_]*31|港台[电视電視]*\s*31)(?![0-9])[\s\S]*$,港台電視 31,RTHK31,RTHK 31,RTHK-31,港台电视31,港臺電視31超清[RTHK TV 31 HD+],港臺電視31,RTHK TV 31,RTHK TV 31 HD+,港臺電視31超清,港臺電視31高清,[BD]港臺電視31高清,rthk31,RTHK-31高码,RTHK-31频陆,港台電視31,RTHK TV31
 港台电视 32,re:(?i)^\s*(?:RTHK[-\s_]*32|港台[电视電視]*\s*32)(?![0-9])[\s\S]*$,港台電視 32,RTHK32,RTHK 32,RTHK-32,港台电视32,港臺電視32超清[RTHK TV 32 HD+],港臺電視32,RTHK TV 32,RTHK TV 32 HD+,港臺電視32超清,港臺電視32高清,[BD]港臺電視32高清,rthk32,RTHK-32高码,RTHK-32频陆,港台電視32,RTHK TV32
 
@@ -86,7 +84,6 @@ AstroAEC,Astro AEC,Astro AEC(多音轨字幕),ASTROAEC,Astro AEC *ee,Astro AEC *
 Astro欢喜台,ASTRO欢喜台,ASTRO 欢喜 *b,astro欢喜,Astro 欢喜台,Astr欢喜台,Astro 欢喜,astro欢喜台
 天映频道,天映頻道,天映,天映频道(新加坡),[BD]天映 *b,[BD]天映,天映频道 (新加坡),Celestial Movies,天映频道频晴,天映频伍,天映频陆,CelestialMovies,Celestial Movies (576i),CELESTIAL MOVIES
 龙华卡通,龍華卡通,龙华卡通台,龍華卡通台
-三立新闻,三立新聞inews,三立新聞,三立INEWS HD,三立新闻台,SET News,三立NEWS+,三立新闻频晴,三立新闻频陆,三立新闻4Gtv
 中视,中視,中視HD,中视 *a,[BD]中视,中视综合台,中国电视公司
 东森综合,东森综合台,東森綜合,東森綜合2,東森綜合臺,東森綜合台,东森综合频晴,东森综合频陆
 靖天电影,靖天電影,[BD]靖天电影,[BD]靖天電影,靖天电影台,靖天電影台,靖天电影频晴
@@ -142,7 +139,6 @@ CNA,cna,亚洲新闻台
 CNN,cnn,cnn新闻
 IHOT爱体育,ihot爱体育,爱体育
 IHOT爱院线,ihot爱院线,爱院线
-J2,bj2,j2,tvbj2
 myTV SUPER 18台,mytvsuper18,mytvsuper18台,香港myTV SUPER 18台,myTV SUPER18,myTVSUPER18
 NHK World,nhkworld,nhkworldjapan,nhkworldpremium,nhk新闻,NHK WORLD JAPAN,NHK World-Japan,NHK World-Japan (1080p),NHK World-Japan (720p),NHK World-Japan (576p),NHK World-Japan HD (1080p),NHK World-Japan HD (720p)
 NHK総合,NHK综合,NHK General TV JOJG-DTV,NHK General TV JOJG-DTV (1080i),JOJG-DTV (1080p),NHK総合 (東京) Ⓖ

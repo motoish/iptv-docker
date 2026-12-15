@@ -94,9 +94,6 @@ CGTN阿语
 TVBS亚洲
 TVBS
 TVB Plus
-三立台湾
-无线新闻台
-三立新闻
 凤凰中文
 凤凰资讯
 凤凰卫视
@@ -105,7 +102,6 @@ TVB Plus
 香港卫视
 翡翠台
 明珠台
-J2
 Viutv
 东森综合
 东森超视
@@ -168,7 +164,10 @@ Arirang
 NHK World
 NHK総合
 日テレNEWS
+日テレNEWSセレクト
 FNNプライムオンライン
+MBSニュース
+共同通信News
 ウェザーニュースLiVE
 CNNj
 CH8
