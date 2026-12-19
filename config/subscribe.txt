@@ -9,8 +9,6 @@ https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-https://live.zbds.top/tv/iptv4.txt
-https://develop202.github.io/migu_video/interface.txt
 https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
 https://raw.githubusercontent.com/vamoschuck/TV/main/M3U
 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
@@ -28,7 +26,6 @@ https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt
 https://raw.githubusercontent.com/maitel2020/iptv-self-use/main/iptv.txt
 https://raw.githubusercontent.com/xiongjian83/TvBox/main/live.txt
 https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt
-https://live.zhoujie218.top/tv/iptv4.txt
 https://tv.850930.xyz/kdsb.txt
 https://tv.850930.xyz/pix.m3u
 

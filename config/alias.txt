@@ -27,25 +27,25 @@ CCTV-4K,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9])\s*(?:[Kk]|Ｋ)\b[\s\S]*$,CCTV4K,cctv4
 CCTV-8K,re:(?i)^\s*CCTV[-\s_]*0?8(?![0-9])\s*(?:[Kk]|Ｋ)\b[\s\S]*$,CCTV8K,CCTV8K 超高清,CCTV-8K超高清[3840*2160],cctv8k_120m,cctv8k_36m,CCTV8K超高清,CCTV-8k高码,cctv-8k超高清,CCTV 8K,CCTV 8k 超高清,[BD]cctv-8k超高清,CCTV8k,cctv8k超高清,CCTV-8K超高清,cctv8k 120m,cctv8k 36m,cctv8k
 
 兵器科技,CCTV兵器,CCTV兵器科技,CCTV-兵器科技,CCTV兵器科技HD,兵器科技HD,兵器科技HD 1080P,cctv兵器科技,cc兵器科技,央视兵器科技hd,CCTV 兵器科技,CCTV-Weapon & Technology,CCTV-Weapon_&_Technology_,CCTV-Weapon & Technology (1080p),CCTV-Weapon_&_Technology_(1080p)
-第一剧场,CCTV第一剧场,CCTV-第一剧场,CCTV第一剧场HD,CCTV第一劇場,cctv-第一剧场,cctv第一剧场,[BD]cctv-第一剧场,[BD]cctv第一剧场,第一剧场HD,第一剧场HD 1080P,CCTV电影轮播,cc第一剧场,央视第一剧场hd,第一,CCTV 第一剧场,CCTV-第一剧场HD,第一.剧场,CCTV-The First Theater,CCTV-The_First_Theater_,CCTV-The First Theater (1080p),CCTV-The_First_Theater_(1080p)
+第一剧场,CCTV第一剧场,CCTV-第一剧场,CCTV第一剧场HD,CCTV第一劇場,cctv-第一剧场,cctv第一剧场,[BD]cctv-第一剧场,[BD]cctv第一剧场,第一剧场HD,第一剧场HD 1080P,CCTV电影轮播,cc第一剧场,央视第一剧场hd,CCTV 第一剧场,CCTV-第一剧场HD,第一.剧场,CCTV-The First Theater,CCTV-The_First_Theater_,CCTV-The First Theater (1080p),CCTV-The_First_Theater_(1080p)
 发现之旅,CCTV发现之旅,CCTV-发现之旅,发现之旅HD,发现之旅HD 1080P,cctv发现之旅,CCTV 发现之旅
 风云剧场,CCTV风云剧场,CCTV-风云剧场,CCTV风云剧场HD,风云剧场HD,风云剧场HD 1080P,cctv风云剧场,cc风云剧场,CCTV 风云剧场,风云.剧场,CCTV-Storm Theater,CCTV-Storm_Theater_,CCTV-Storm Theater (1080p),CCTV-Storm_Theater_(1080p),cctv1风云剧场
 风云音乐,CCTV风云音乐,CCTV-风云音乐,CCTV风云音乐HD,CCTV風雲音樂,cctv-风云音乐,[BD]cctv-风云音乐,风云音乐HD,风云音乐HD 1080P,cctv风云音乐,cc风云,央视风云音乐,CCTV 风云音乐,CCTV-风云音乐HD,风云.音乐,CCTV-Storm Music,CCTV-Storm_Music_,CCTV-Storm Music (1080p),CCTV-Storm_Music_(1080p)
 风云足球,CCTV风云足球,CCTV-风云足球,CCTV风云足球HD,cctv风云足球,cctv-风云足球,风云足球HD,风云足球HD 1080P,cc风云足球,央视风云足球hd,CCTV 风云足球,风云足球频晴,CCTV-风云足球HD,风云.足球,CCTV-Storm Football,CCTV-Storm_Football_,CCTV-Storm Football (1080p),CCTV-Storm_Football_(1080p)
-央视台球,CCTV央视台球,CCTV-央视台球,CCTV央视台球HD,CCTV-台球,央视台球HD,央视台球HD 1080P,球,cctv央视台球,cc央视球,央视台球hd,CCTV 央视台球,CCTV-Billiards,CCTV-Billiards_,CCTV-Billiards (1080p),CCTV-Billiards_(1080p)
+央视台球,CCTV央视台球,CCTV-央视台球,CCTV央视台球HD,CCTV-台球,央视台球HD,央视台球HD 1080P,cctv央视台球,cc央视球,央视台球hd,CCTV 央视台球,CCTV-Billiards,CCTV-Billiards_,CCTV-Billiards (1080p),CCTV-Billiards_(1080p)
 高尔夫网球,CCTV高尔夫球,CCTV高尔夫·网球,CCTV-高尔夫网琿,CCTV高尔夫网球,CCTV-高尔夫网球,CCTV高尔夫网球HD,CCTV-央视高网,高尔夫网球HD,高尔夫网球HD 1080P,cc高尔夫网球,CCTV 高尔夫网球,高尔网球频晴,高尔夫网球高清,高尔夫·网球,CCTV-Golf & Tennis,CCTV-高尔夫·网球,CCTV-Golf_&_Tennis_,CCTV-Golf & Tennis (1080p),CCTV-Golf_&_Tennis_(1080p)
 怀旧剧场,CCTV怀旧剧场,CCTV-怀旧剧场,CCTV怀旧剧场HD,CCTV怀旧剧圿,CCTV-怀旧剧圿,怀旧剧场HD,怀旧剧场HD 1080P,cctv怀旧剧场,cc怀旧剧场,央视怀旧剧场hd,CCTV 怀旧剧场,CCTV-Nostalgia Theater,CCTV-Nostalgia_Theater_,CCTV-Nostalgia Theater (1080p),CCTV-Nostalgia_Theater_(1080p)
-老故事,CCTV老故事,CCTV-老故事,CCTV老故亿,中央新影-老故亿,重温经典,cctv老故事,CCTV 老故事,老故事SD
+老故事,CCTV老故事,CCTV-老故事,CCTV老故亿,中央新影-老故亿,cctv老故事,CCTV 老故事,老故事SD
 女性时尚,CCTV女性时尿,CCTV-女性时尿,CCTV女性时尚,CCTV-女性时尚,CCTV女性时尚HD,女性时尚HD,女性时尚HD 1080P,cctv女性时尚,cc女性时尚,CCTV 女性时尚,女性.时尚,CCTV-Women's Fashion,CCTV-Women's_Fashion_,CCTV-Women's Fashion (1080p),CCTV-Women's_Fashion_(1080p)
 世界地理,CCTV世界地理,CCTV-世界地理,CCTV世界地理HD,世界地理HD,世界地理HD 1080P,cctv世界地理,cc世界地理,央视世界地理,CCTV 世界地理,CCTV-World Geography,CCTV-World_Geography_,CCTV-World Geography (1080p),CCTV-World_Geography_(1080p)
 文化精品,CCTV文化精品,CCTV-文化精品,CCTV央视文化精品,CCTV-央视文化精品,CCTV央视文化精品HD,cc央视文化精品,cctv文化精品,央视文化精品,央视文化精品hd,CCTV 文化精品,CCTV-Culture of Quality,CCTV-Culture_of_Quality_,CCTV-Culture of Quality (1080p),CCTV-Culture_of_Quality_(1080p)
 中学生,CCTV中学甿,CCTV中学生,CCTV-中学生,中央新影-中学甿,中学生HD,cctv中学生
 
-CETV-1,re:(?i)^\s*CETV[-\s_]*0?1(?![0-9])[\s\S]*$,CETV1,CETV1中国教育,CETV1 中国教育,中国教育1,中国教育1HD,中国教育1台,cetv1 高清,CETV1HD,CETV 1 中国教育,ce1教育,cetv1,cetv1高清,中国教育,中国教育一台,中国教育电视台1,教育1台,中国教育电视台,教育1HD,CETV1SD
-CETV-2,re:(?i)^\s*CETV[-\s_]*0?2(?![0-9])[\s\S]*$,CETV2,CETV2中国教育,CETV2 中国教育,中国教育2,中国教育2HD,CETV 2 中国教育,cetv2,cetv2高清,中国教育2台,中国教育二台,中国教育电视台2,教育2台,教育2HD,CETV2SD
-CETV-4,re:(?i)^\s*CETV[-\s_]*0?4(?![0-9])[\s\S]*$,CETV4,CETV4中国教育,CETV4 中国教育,中国教育4,中国教育4HD,中国教育4台,CETV4HD,CETV 4 中国教育,ce4职业教育,cetv4,cetv4高清,中国教育四台,中国教育电视台4,教育4台,教育4HD,CETV4SD
-CGTN英语,CGTN英语新闻,CGTN国际,CGTN国际 1080P,cgtn,cgtn新闻,[BD]cgtn,[BD]cgtn新闻,CGTNHD,cgtn英语,CGTN主频道,CGTN英語頻道,备用源1:CGTN,CGTN主,CGTNSD,CGTN英文,CGTN英语频道
-CGTN俄语,CGTN俄罗斯语,cgtnrussian,cgtn俄语,CGTN Russian,CGTN Pусский
+CETV1,CETV-1,re:(?i)^\s*CETV[-\s_]*0?1(?![0-9])[\s\S]*$,CETV1中国教育,CETV1 中国教育,中国教育1,中国教育1HD,中国教育1台,cetv1 高清,CETV1HD,CETV 1 中国教育,ce1教育,cetv1高清,中国教育,中国教育一台,中国教育电视台1,教育1台,中国教育电视台,教育1HD,CETV1SD
+CETV2,CETV-2,re:(?i)^\s*CETV[-\s_]*0?2(?![0-9])[\s\S]*$,CETV2中国教育,CETV2 中国教育,中国教育2,中国教育2HD,CETV 2 中国教育,cetv2高清,中国教育2台,中国教育二台,中国教育电视台2,教育2台,教育2HD,CETV2SD
+CETV4,CETV-4,re:(?i)^\s*CETV[-\s_]*0?4(?![0-9])[\s\S]*$,CETV4中国教育,CETV4 中国教育,中国教育4,中国教育4HD,中国教育4台,CETV4HD,CETV 4 中国教育,ce4职业教育,cetv4高清,中国教育四台,中国教育电视台4,教育4台,教育4HD,CETV4SD
+CGTN英语,CGTN英语新闻,CGTN国际,CGTN国际 1080P,cgtn,cgtn新闻,[BD]cgtn,[BD]cgtn新闻,CGTNHD,CGTN主频道,CGTN英語頻道,备用源1:CGTN,CGTN主,CGTNSD,CGTN英文,CGTN英语频道
+CGTN俄语,CGTN俄罗斯语,cgtnrussian,CGTN Russian,CGTN Pусский
 
 广东珠江,GDTV-2,珠江,珠江频道,珠江台,广东珠江高清,珠江高清,广东珠江HD,广东珠江频晴,备用源1:广东珠江
 广东体育,re:(?i)^\s*广东(?:体育|體育)[\s\S]*$,广东体育频道,广东体育高清,广东体育HD,广体,广东体育频晴,备用源1:广东体育
@@ -54,7 +54,7 @@ CGTN俄语,CGTN俄罗斯语,cgtnrussian,cgtn俄语,CGTN Russian,CGTN Pусски
 大湾区卫视,re:(?i)^\s*(?:大湾区|大灣區)卫视[\s\S]*$,大湾区卫视高清,大湾区卫视HD,大湾区卫视hd,大湾区卫视卫视高清,大湾区海外版,大湾区卫视(珠江),南方卫视上星版,大湾区卫视频晴,备用源1:大湾区卫视
 广州综合,re:(?i)^\s*广州(?:电视台)?综合[\s\S]*$,广州综合频道,广州电视综合频道,广州电视台综合频道,广州一套,广州1,广视综合,广州综合频晴,备用源1:广州综合,备用源2:广州综合,备用源3:广州综合,广州电视台综合,Guangzhou TV,Guangzhou_TV
 
-翡翠台,TVb翡翠台,tvb翡翠台,TVB翡翠台,翡翠台(字幕),翡翠台备,翡翠台超清[Jade HD+],翡翠台超清,Jade HD+,翡翠台(多音轨字幕),TVB翡翠,无线翡翠,翡翠,tvb翡翠,[BD]翡翠台,[BD]翡翠,无线翡翠Pdtv,翡翠台2,b翡翠,高清翡翠台,黄金翡翠,TVB翡翠台 4K,TVB翡翠台 1080P,無綫翡翠台,翡翠台北美版,无线翡翠频晴,无线翡翠高码,黄金翡翠频晴,无线翡翠频伍,无线翡翠频陆,无线翡翠台,TVB翡翠台H.265,Jade,TVB Jade,TVB翡翠台4K,TVB翡翠台1080P,TVB翡翠台（备用）,TVB 翡翠台,TVB翡翠台 H.265,黄金翡翠频陆,TVB jade,TVB翡翠(马来),TVB翡翠台(备用)
+翡翠台,TVb翡翠台,tvb翡翠台,TVB翡翠台,翡翠台(字幕),翡翠台备,翡翠台超清[Jade HD+],翡翠台超清,Jade HD+,翡翠台(多音轨字幕),TVB翡翠,无线翡翠,翡翠,tvb翡翠,[BD]翡翠台,[BD]翡翠,无线翡翠Pdtv,翡翠台2,b翡翠,高清翡翠台,TVB翡翠台 4K,TVB翡翠台 1080P,無綫翡翠台,翡翠台北美版,无线翡翠频晴,无线翡翠高码,无线翡翠频伍,无线翡翠频陆,无线翡翠台,TVB翡翠台H.265,Jade,TVB Jade,TVB翡翠台4K,TVB翡翠台1080P,TVB翡翠台（备用）,TVB 翡翠台,TVB翡翠台 H.265,TVB jade,TVB翡翠(马来),TVB翡翠台(备用)
 明珠台,TVb明珠台,tvb明珠台,TVB明珠台,TVB Pearl,明珠台(字幕),明珠,明珠台超清[Pearl HD+],明珠台超清,Pearl HD+,TVB明珠,明珠台(多音轨字幕),无线明珠,[BD]明珠台高清,[BD]明珠,无线明珠Pdtv,pearl,tvbpearl,re:^明珠台\s*\(.*?\).*$,無綫明珠台,TVBPearl,无线明珠频晴,无线明珠高码,无线明珠频陆,无线明珠台,Pearl,TVB 明珠台
 北京卫视,北京卫视4K,北京卫视4K超高清,北京衛視,北京卫视高清,北京卫视 高清,北京卫视 8m1080,[BD]北京卫视高清,[BD]北京卫视 8m1080,[BD]北京卫视 高清,北京卫视HD,[BD]北京卫视,北京卫视高清 1080P,北京卫视HD 1080P,北京卫视4k,北京卫视超高清,北京卫视4K 4K,北京卫视4K-25P,北京卫视4K25,北京卫视4K50,北京卫视hd,北京淘baby,BRTV北京卫视,北京卫视频晴,北京卫视HEVC,北京卫视_HEVC,BRTV_北京卫视_,Beijing Satellite TV,BRTV 北京卫视 (1080p),BRTV_北京卫视_(1080p),北京卫视SD,北京卫视咪咕,北京卫视4k超,北京卫视4K超,BRTV 北京卫视,BRTV 北京卫视 [Not 24/7]
 凤凰中文,凤凰卫视中文台,鳳凰衛視中文,鳳凰中文,鳳凰中文台,凤凰卫视中文,[BD]鳳凰衛視中文,[BD]凤凰中文,[BD]凤凰卫视中文,凤凰中文Pdtv,凤凰中文hd,凤凰中文台,凤凰卫视,鳳凰衛視中文台,凤凰中文频晴,Phoenix Chinese Channel,凤凰卫视 中文台,凤凰卫视频陆,凤凰中文ipv6
@@ -62,34 +62,31 @@ CGTN俄语,CGTN俄罗斯语,cgtnrussian,cgtn俄语,CGTN Russian,CGTN Pусски
 港台电视 31,re:(?i)^\s*(?:RTHK[-\s_]*31|港台[电视電視]*\s*31)(?![0-9])[\s\S]*$,港台電視 31,RTHK31,RTHK 31,RTHK-31,港台电视31,港臺電視31超清[RTHK TV 31 HD+],港臺電視31,RTHK TV 31,RTHK TV 31 HD+,港臺電視31超清,港臺電視31高清,[BD]港臺電視31高清,rthk31,RTHK-31高码,RTHK-31频陆,港台電視31,RTHK TV31
 港台电视 32,re:(?i)^\s*(?:RTHK[-\s_]*32|港台[电视電視]*\s*32)(?![0-9])[\s\S]*$,港台電視 32,RTHK32,RTHK 32,RTHK-32,港台电视32,港臺電視32超清[RTHK TV 32 HD+],港臺電視32,RTHK TV 32,RTHK TV 32 HD+,港臺電視32超清,港臺電視32高清,[BD]港臺電視32高清,rthk32,RTHK-32高码,RTHK-32频陆,港台電視32,RTHK TV32
 
-NewTV动作电影,NEWTV动作电影,newtv动作电影
-
 四川卫视,四川卫视4K,四川卫视4K25,四川卫视4K50,四川衛視,四川卫视高清,四川卫视 高清,四川卫视 8m1080,[BD]四川卫视高清,[BD]四川卫视 8m1080,[BD]四川卫视 高清,四川卫视HD,[BD]四川卫视,四川卫视4k,四川卫视4K 4K,四川卫视4K50P,四川卫视hd,四川卫视频晴,四川卫视SD
 湖南卫视,湖南卫视4K,湖南卫视4K25,湖南卫视4K50,湖南衛視,湖南卫视高清,湖南卫视 高清,湖南卫视 8m1080,[BD]湖南卫视高清,[BD]湖南卫视 8m1080,[BD]湖南卫视 高清,湖南卫视HD,[BD]湖南卫视,湖南卫视4k,湖南卫视4K 4K,湖南卫视4K50P,湖南卫视hd,芒果台,湖南卫视频晴,湖南卫视HEVC,湖南卫视_HEVC,备用源1:湖南卫视,备用源2:湖南卫视,Hunan TV (2160p),Hunan_TV_(2160p),湖南卫视SD,湖南卫视咪咕,Hunan TV,Hunan_TV_
 
-浙江卫视4K,浙江卫视4k,浙江卫视4K 4K,浙江卫视4K50P,浙江卫视4K25,浙江卫视4K50
-CHC影迷电影,CHC影迷電影,chc影迷电影,[BD]chc影迷电影,[BD]chc电影,CHC影迷电影HD,chc,影迷电影,CHC-影迷电影
-CHC家庭影院,chc家庭影院,[BD]chc家庭影院,CHC家庭影院HD,CHC高清影院高清,chc家庭,家庭影院
-CHC动作电影,CHC動作電影,chc动作电影,[BD]chc动作电影,CHC动作电影HD,CHC动作影院高清,动作
+浙江卫视4K,浙江卫视4K 4K,浙江卫视4K50P,浙江卫视4K25,浙江卫视4K50
+CHC影迷电影,CHC影迷電影,[BD]chc影迷电影,[BD]chc电影,CHC影迷电影HD,chc,影迷电影,CHC-影迷电影
+CHC家庭影院,[BD]chc家庭影院,CHC家庭影院HD,CHC高清影院高清,chc家庭,家庭影院
+CHC动作电影,CHC動作電影,[BD]chc动作电影,CHC动作电影HD,CHC动作影院高清
 CGTN纪录,CGTN Documentary,cgtn documentary,[BD]cgtn纪录,[BD]cgtn documentary,CGTN纪录HD,CGTN纪录频道,CGNT记录频道,CGTN外语纪录,CGTN-外语纪录,CGTN纪录片,CGNT记录,CGNT 记录频道
 华丽翡翠台,翡翠台华丽,翡翠台(馬來),翡翠台(马来),华丽翡翠台(多音轨字幕),华丽翡翠台(新加坡),无线华丽,TVB华丽翡翠,TVB华丽翡翠新加坡,tvb華麗,Astro华丽台 *b,无线华丽Pdtv,无线华丽台,華麗翡翠台
-TVB Plus,TVBPlus,TVB plus 超清,TVB+,TVB PLUS(多音轨字幕),tvb plus超清,tvb+,tvbplus,tvb plus,TVBS Plus,Plus综合Pdtv,Plus综合,Plus综合频晴,无线Plus频伍,TVB82,82台,无线82台,TVB Plus 82,TVB综合频道,TVB Plus82,TVBplus,TVB Plus H.265,备用源1:TVB Plus,TVB综合,无线Plus台,TVB PLUS,TVBPLUS,Plus综合高码,TVB plus
-TVB星河,无线星河,TVB星河国语,TVB星河(多音轨字幕),无线星河Pdtv,tvb星河,tvb星河频道,星河,TVB无线星河,无线星河频晴,星河频道,备用源1:TVB星河,备用源2:TVB星河,TVB星河频道,无线星河国,无线星河粤,TVB Xing He,TVB XingHe
-TVBS亚洲,TVBS亚洲
+TVB Plus,TVBPlus,TVB plus 超清,TVB+,TVB PLUS(多音轨字幕),tvb plus超清,tvb+,tvbplus,TVBS Plus,Plus综合Pdtv,Plus综合,Plus综合频晴,无线Plus频伍,TVB82,82台,无线82台,TVB Plus 82,TVB综合频道,TVB Plus82,TVBplus,TVB Plus H.265,备用源1:TVB Plus,TVB综合,无线Plus台,TVBPLUS,Plus综合高码
+TVB星河,无线星河,TVB星河国语,TVB星河(多音轨字幕),无线星河Pdtv,tvb星河频道,星河,TVB无线星河,无线星河频晴,星河频道,备用源1:TVB星河,备用源2:TVB星河,TVB星河频道,无线星河国,无线星河粤,TVB Xing He,TVB XingHe
 凤凰资讯,鳳凰資訊HD,鳳凰資訊台,鳳凰衛視資訊,[BD]凤凰卫视资讯,凤凰资讯Pdtv,凤凰资讯hd,凤凰资讯台,凤凰卫视资讯台,鳳凰衛視資訊台,凤凰资讯高清,凤凰信息频晴,凤凰资讯频陆,备用源1:凤凰资讯,Phoenix InfoNews Channel,凤凰卫视 资讯台,凤凰资讯ipv6
-香港卫视,香港衛視,香港卫视高清,香港卫视 高清,香港卫视 8m1080,香港卫视HKS,香港卫视频晴,卫视频晴
-ViuTV,VIUTV,ViuTV HD+,viutv高清,viutv,viutv香港,VIU TV,ViuTV1,ViuTV壹台,ViuTV-粤频晴,ViuTv_粤高码,ViuTv_英高码,ViuTV-英频晴,VIUTV'粤频晴,VIU TV H.265,备用源1:ViuTV,ViuTv粤高码,ViuTv英高码,VIUtv台粤,VIUTV1,VIUTV'粤,VIUTV台粤,VIUTV台-粤,备用源1:VIUTV
-AstroAOD,Astro AOD,Astro AOD(多音轨字幕),ASTROAOD,astro aod,Astro AOD *b,Astro AOD *ee
-AstroAEC,Astro AEC,Astro AEC(多音轨字幕),ASTROAEC,Astro AEC *ee,Astro AEC *b,astroaec
-Astro欢喜台,ASTRO欢喜台,ASTRO 欢喜 *b,astro欢喜,Astro 欢喜台,Astr欢喜台,Astro 欢喜,astro欢喜台
+香港卫视,香港衛視,香港卫视高清,香港卫视 高清,香港卫视 8m1080,香港卫视HKS,香港卫视频晴
+ViuTV,ViuTV HD+,viutv高清,viutv香港,VIU TV,ViuTV1,ViuTV壹台,ViuTV-粤频晴,ViuTv_粤高码,ViuTv_英高码,ViuTV-英频晴,VIUTV'粤频晴,VIU TV H.265,备用源1:ViuTV,ViuTv粤高码,ViuTv英高码,VIUtv台粤,VIUTV1,VIUTV'粤,VIUTV台粤,VIUTV台-粤,备用源1:VIUTV
+Astro AOD,AstroAOD,Astro AOD(多音轨字幕),ASTROAOD,Astro AOD *b,Astro AOD *ee
+Astro AEC,AstroAEC,Astro AEC(多音轨字幕),ASTROAEC,Astro AEC *ee,Astro AEC *b,astroaec
+Astro 欢喜台,Astro欢喜台,ASTRO欢喜台,ASTRO 欢喜 *b,astro欢喜,Astr欢喜台,Astro 欢喜,astro欢喜台
 天映频道,天映頻道,天映,天映频道(新加坡),[BD]天映 *b,[BD]天映,天映频道 (新加坡),Celestial Movies,天映频道频晴,天映频伍,天映频陆,CelestialMovies,Celestial Movies (576i),CELESTIAL MOVIES
 龙华卡通,龍華卡通,龙华卡通台,龍華卡通台
-中视,中視,中視HD,中视 *a,[BD]中视,中视综合台,中国电视公司
+中視,中视,中視HD,中视 *a,[BD]中视,中视综合台,中国电视公司
 东森综合,东森综合台,東森綜合,東森綜合2,東森綜合臺,東森綜合台,东森综合频晴,东森综合频陆
-靖天电影,靖天電影,[BD]靖天电影,[BD]靖天電影,靖天电影台,靖天電影台,靖天电影频晴
+靖天電影台,靖天电影,靖天電影,[BD]靖天电影,[BD]靖天電影,靖天电影台,靖天电影频晴
 东森电影,東森電影,東森電影 *ee,[BD]東森電影,[BD]東森電影 *ee,东森电影台,東森電影台,東森电影国,东森电影频晴
 澳视澳门,澳視澳門,澳视澳门Pdtv,TDM Ou Mun Macau,TDM Ou Mun-Macau,备用源1:澳视澳门,备用源2:澳视澳门,TDM Ou Mun,澳门澳门Macau,澳門-MACAU,澳门Macau,澳门-MACAU,MACAU,澳门mac台
-澳视卫星,澳視衛星,澳视卫星Pdtv,备用源1:澳视卫星,备用源2:澳视卫星,TDM-Macau Satellite,TDMMacauSatellite,澳门-Macau
+澳视卫星,澳視衛星,澳视卫星Pdtv,备用源1:澳视卫星,备用源2:澳视卫星,TDM-Macau Satellite,TDMMacauSatellite
 澳门综艺,澳門綜藝,澳门综艺Pdtv,TDM Entertainment,综艺Pdtv
 澳门莲花,澳门莲花卫视,莲花卫视
 CHU,CHU综合,CHU综合Pdtv
@@ -112,7 +109,7 @@ CH8,CH8综合,Channel 8,[BD]channel 8,CH8综合Pdtv
 江西卫视,江西衛視,江西卫视高清,江西卫视 高清,江西卫视 8m1080,[BD]江西卫视高清,[BD]江西卫视 8m1080,[BD]江西卫视 高清,江西卫视HD,[BD]江西卫视,江西卫视hd,江西卫视频晴,江西卫视HEVC,江西卫视_HEVC,备用源1:江西卫视,江西卫视SD,江西卫视咪咕
 辽宁卫视,遼寧衛視,辽宁卫视高清,辽宁卫视 高清,辽宁卫视 8m1080,[BD]辽宁卫视高清,[BD]辽宁卫视 8m1080,[BD]辽宁卫视 高清,辽宁卫视HD,[BD]辽宁卫视,辽宁卫视hd,辽宁卫视频晴,辽宁卫视HEVC,辽宁卫视_HEVC,备用源1:辽宁卫视,辽宁卫视SD
 内蒙古卫视,內蒙古衛視,内蒙古卫视高清,内蒙古卫视 高清,内蒙古卫视 8m1080,[BD]内蒙古卫视高清,[BD]内蒙古卫视 8m1080,[BD]内蒙古卫视 高清,内蒙古卫视HD,[BD]内蒙古卫视,内蒙,内蒙古卫视hd,Nei Monggol TV,内蒙古卫视频晴,备用源1:内蒙古卫视,备用源2:内蒙古卫视,Nei Monggol TV (1080i) [Not 24/7],内蒙古卫视SD,内蒙古
-宁夏卫视,寧夏衛視,宁夏卫视高清,宁夏卫视 高清,宁夏卫视 8m1080,[BD]宁夏卫视高清,[BD]宁夏卫视 8m1080,[BD]宁夏卫视 高清,宁夏卫视HD,[BD]宁夏卫视,宁夏卫视hd,宁夏卫视频晴,备用源1:宁夏卫视,Ningxia Satellite Channel,卫视频道,宁夏卫视SD
+宁夏卫视,寧夏衛視,宁夏卫视高清,宁夏卫视 高清,宁夏卫视 8m1080,[BD]宁夏卫视高清,[BD]宁夏卫视 8m1080,[BD]宁夏卫视 高清,宁夏卫视HD,[BD]宁夏卫视,宁夏卫视hd,宁夏卫视频晴,备用源1:宁夏卫视,Ningxia Satellite Channel,宁夏卫视SD
 青海卫视,青海衛視,青海卫视高清,青海卫视 高清,青海卫视 8m1080,[BD]青海卫视高清,[BD]青海卫视 8m1080,[BD]青海卫视 高清,青海卫视HD,[BD]青海卫视,青海卫视hd,青海卫视频晴,备用源1:青海卫视,青海卫视SD,Qinghai TV,Qinghai_TV
 三沙卫视,三沙衛視,三沙卫视高清,三沙卫视 高清,三沙卫视 8m1080,[BD]三沙卫视高清,[BD]三沙卫视 8m1080,[BD]三沙卫视 高清,三沙卫视HD,[BD]三沙卫视,三沙卫视频晴,三沙卫视SD
 山东卫视,山東衛視,山东卫视高清,山东卫视 高清,山东卫视 8m1080,[BD]山东卫视高清,[BD]山东卫视 8m1080,[BD]山东卫视 高清,山东卫视HD,[BD]山东卫视,山东卫视hd,山东卫视频晴,山东卫视HEVC,山东卫视_HEVC,备用源1:山东卫视,Shandong Satellite TV,山东卫视SD,山东卫视咪咕,山东卫视4K
@@ -123,95 +120,79 @@ CH8,CH8综合,Channel 8,[BD]channel 8,CH8综合Pdtv
 西藏卫视,西藏衛視,西藏卫视高清,西藏卫视 高清,西藏卫视 8m1080,[BD]西藏卫视高清,[BD]西藏卫视 8m1080,[BD]西藏卫视 高清,西藏卫视HD,[BD]西藏卫视,西藏卫视hd,西藏影视,西藏影视文化,西藏藏语频道,西藏卫视频晴,备用源1:西藏卫视,Xizang TV Tibetan (720p) [Not 24/7],西藏卫视SD,Xizang_TV_Tibetan_(720p)_[Not_24/7],Xizang TV Tibetan,Xizang_TV_Tibetan__[Not_24/7]
 新疆卫视,新疆衛視,新疆卫视高清,新疆卫视 高清,新疆卫视 8m1080,[BD]新疆卫视高清,[BD]新疆卫视 8m1080,[BD]新疆卫视 高清,新疆卫视HD,[BD]新疆卫视,新疆卫视hd,Xinjiang TV,新疆卫视频晴,备用源1:新疆卫视,新疆卫视SD
 云南卫视,雲南衛視,云南卫视高清,云南卫视 高清,云南卫视 8m1080,[BD]云南卫视高清,[BD]云南卫视 8m1080,[BD]云南卫视 高清,云南卫视HD,[BD]云南卫视,云南卫视hd,云南卫视频晴,备用源1:云南卫视,Yunnan Satellite TV,云南卫视SD
-浙江卫视,浙江衛視,浙江卫视高清,浙江卫视 高清,浙江卫视 8m1080,[BD]浙江卫视高清,[BD]浙江卫视 8m1080,[BD]浙江卫视 高清,浙江卫视HD,[BD]浙江卫视,浙江卫视hd,蓝莓台,浙江卫视频晴,浙江卫视HEVC,浙江卫视_HEVC,备用源1:浙江卫视,Zhejiang Satellite TV,Zhejiang_Satellite_TV,浙江卫视SD,浙江卫视咪咕,浙江卫视4K
+浙江卫视,浙江衛視,浙江卫视高清,浙江卫视 高清,浙江卫视 8m1080,[BD]浙江卫视高清,[BD]浙江卫视 8m1080,[BD]浙江卫视 高清,浙江卫视HD,[BD]浙江卫视,浙江卫视hd,蓝莓台,浙江卫视频晴,浙江卫视HEVC,浙江卫视_HEVC,备用源1:浙江卫视,Zhejiang Satellite TV,Zhejiang_Satellite_TV,浙江卫视SD,浙江卫视咪咕
 兵团卫视,兵團衛視,兵团卫视高清,兵团卫视 高清,兵团卫视 8m1080,[BD]兵团卫视高清,[BD]兵团卫视 8m1080,[BD]兵团卫视 高清,兵团卫视HD,[BD]兵团卫视,兵团卫视高清 1080P,兵团卫视HD 1080P,兵团卫视hd,兵团卫视频晴,兵团卫视SD,兵团卫视咪咕
 
 # Source: https://github.com/Guovin/iptv-api/discussions/1082
 # Discussion #1082: imported from the linked attachment and direct-text comments.
 # Ambiguous aliases and cross-channel regular expressions are intentionally excluded to prevent stream mixing.
-ARIRANGTV,arirang
-CGTN法语,cgtnfrench,cgtn法语,CGTN法语频道,CGTN FRANCAIS,CGTN French (1080p),CGTN French,CGTN Français,CGTN_French_(1080p),CGTN_French_
-CGTN西班语,cgtnspanish,cgtn西班牙语,cgtn西语
-CGTN西语,CGTN西班牙语,CGTN-西班牙语,CGTN Espanol,CGTN ESPANOL,CGTN Spanish,CGTN Spanish (720p),CGTN Español,CGTN西班牙语(IPV6),CGTN_Spanish_(720p),CGTN Español (1080p),CGTN_Spanish_
-CGTN阿拉伯语,cgtnarabic,cgtn阿拉伯语,cgtn阿语
-CGTN阿语,CGTN-阿拉伯语,CGTN Arabic,CGTN العربية,CGTN阿拉伯语(IPV6),CGTN Arabic (1080p) [Not 24/7]
-CNA,cna,亚洲新闻台
-CNN,cnn,cnn新闻
-IHOT爱体育,ihot爱体育,爱体育
-IHOT爱院线,ihot爱院线,爱院线
-myTV SUPER 18台,mytvsuper18,mytvsuper18台,香港myTV SUPER 18台,myTV SUPER18,myTVSUPER18
+Arirang,ARIRANGTV
+CGTN法语,cgtnfrench,CGTN法语频道,CGTN FRANCAIS,CGTN French (1080p),CGTN French,CGTN Français,CGTN_French_(1080p),CGTN_French_
+CGTN西语,CGTN西班牙语,CGTN-西班牙语,CGTN Espanol,CGTN ESPANOL,CGTN Spanish,CGTN Spanish (720p),CGTN Español,CGTN西班牙语(IPV6),CGTN_Spanish_(720p),CGTN Español (1080p),CGTN_Spanish_,CGTN西班语,cgtnspanish,cgtn西班牙语
+CGTN阿语,CGTN-阿拉伯语,CGTN Arabic,CGTN العربية,CGTN阿拉伯语(IPV6),CGTN Arabic (1080p) [Not 24/7],CGTN阿拉伯语,cgtnarabic,cgtn阿拉伯语
+CNA,亚洲新闻台,亞洲新聞台,亚洲新闻,CNA International,CAN亚洲新闻台
+CNN,cnn新闻
+爱体育,IHOT爱体育,ihot爱体育,iHOT 爱体育,iHOT爱体育
+爱院线,IHOT爱院线,ihot爱院线,iHOT 爱院线,iHOT爱院线
+myTV SUPER 18台,mytvsuper18,mytvsuper18台,香港myTV SUPER 18台,myTV SUPER18,myTVSUPER18,myTV SUPER 18
 NHK World,nhkworld,nhkworldjapan,nhkworldpremium,nhk新闻,NHK WORLD JAPAN,NHK World-Japan,NHK World-Japan (1080p),NHK World-Japan (720p),NHK World-Japan (576p),NHK World-Japan HD (1080p),NHK World-Japan HD (720p)
 NHK総合,NHK综合,NHK General TV JOJG-DTV,NHK General TV JOJG-DTV (1080i),JOJG-DTV (1080p),NHK総合 (東京) Ⓖ
 日テレNEWS,日テレNEWS24,Nippon TV News24,NEWS24
 ウェザーニュースLiVE,Weathernews,Weathernews (720p),Weathernews LiVE
 CNNj,CNNj (1080p)
-Pet Club,香港Pet Club电视,Pet Club TV,Pet_Club_TV_,PetClubTV,Pet Club TV (1080p)
+Pet Club TV,Pet Club,香港Pet Club电视,Pet_Club_TV_,PetClubTV,Pet Club TV (1080p)
 TVB1,TVB 1
-TVBS,tvbs,台湾TVBS,TVBS HD,Tvbs_HD频陆,Tvbs
+TVBS,台湾TVBS,TVBS HD,Tvbs_HD频陆
 东方影视,上视东方影视,东方影视HD,东方影视频道,上海东方影视
 东方财经,sitv东方财经,东方财经HD,东方财经频道,上海东方财经
 东森超视,東森超視,东森超级电视台,EBC超视,东森超级
-中天亚洲台,中天亚洲,台湾中天亚洲台,CTi Asia,中天亞洲台,CTiAsia,CTI Asia
+中天亞洲台,中天亚洲台,中天亚洲,台湾中天亚洲台,CTi Asia,CTiAsia,CTI Asia
 云南娱乐,云南娱乐频道,云南三套
 云南少儿,云南少儿频道
 云南都市,云南都市频道,云南二套
-亚洲武侠,亚洲武侠频道,亞洲武俠,TVB亚洲武侠
-内蒙古文体娱乐,内蒙古文体娱乐
+TVB亚洲武侠,亚洲武侠,亚洲武侠频道,亞洲武俠
 内蒙新闻,内蒙古新闻综合频道,内蒙古一套,内蒙古新闻综合
-农林卫视,农林卫视
 北京影视,b影视,北京影视频道,北京四套,北京影视高清
 北京文艺,br文艺,b文艺,北京文艺频道,BRTV文艺,北京二套,北京文艺高清
-吉林影视,吉林影视
 四川文化旅游,文化旅游,四川文旅频道,四川二套,四川文旅
 四川新闻,四川新闻频道,四川新闻高清
 四川经济,四川经济频道,四川三套
 大立电视台,大立电视
-天元围棋,天元围棋
 天津体育,天津体育频道,天视体育,天津体育高清
-天津影视,天津影视
 天津文艺,天津文艺频道,天视文艺,天津二套
 天津新闻,天津新闻频道,天视新闻,天津新闻高清
 天津都市,天津都市频道,天视都市,天津四套
-娱乐新闻台,娱乐,TVB 娱乐新闻台,無綫娛樂新聞台,TVB娛樂新聞台,无线娱乐Pdtv,无线娱乐频陆,无线娱乐新闻台,TVB Entertainment News,TVB娱乐新闻,TVB娱乐新闻台,无线娱乐台,无线娱乐频晴,无线娱乐
+TVB娱乐新闻台,娱乐新闻台,TVB 娱乐新闻台,無綫娛樂新聞台,TVB娛樂新聞台,无线娱乐Pdtv,无线娱乐频陆,无线娱乐新闻台,TVB Entertainment News,TVB娱乐新闻,无线娱乐台,无线娱乐频晴,无线娱乐,娛樂新聞台(HK),娱乐新闻
 安徽综艺体育,综艺体育,安徽综艺·体育频道,安徽四套,安徽综艺·体育,安徽综艺,安徽综艺体育频道
-山东教育,山东教育,山东教育卫视
-山东教育卫视,教育卫视,山东教育电视台,山东教育卫视高清,山东教育卫视频晴,山东教育卫视SD
+山东教育卫视,教育卫视,山东教育电视台,山东教育卫视高清,山东教育卫视频晴,山东教育卫视SD,山东教育
 广东公共,广东公共频道
 广东少儿,广东少儿频道,广东青少频道,广东少儿频晴,广东青少
-广东影视,广东影视频道,广东影视高清,广东影视频晴,​广东影视
+广东影视,广东影视频道,广东影视高清,广东影视频晴
 广西国际,广西国际频道,广西对外传播频道,广西对外传播
 广西影视,广西影视频道,广西影视高清
 广西新闻,广西新闻频道,广西新闻高清
 广西综艺旅游,广西旅游,综艺旅游,广西综艺旅游频道,广西综艺频道,广西旅游频道,广西综艺
 广西都市,广西都市频道,广西都市高清
-新片放映厅,新片放映厅
-旅游卫视,旅游
-星卫娱乐,星卫娱乐
 梨园,梨园频道,河南梨园
 欢笑剧场,sitv欢笑剧场,sitv欢笑剧场4k
 江苏综艺,江苏综艺频道,江苏二套,江苏综艺高清,江苏综艺 (576p) [Not 24/7]
 河北农民,河北农民频道,河北对农频道,备用源1:河北农民,河北对农
 河南新闻,河南新闻频道
-河南电视剧,河南电视剧
-河南都市,河南都市
 法治天地,sitv法治天地,法治天地频道,上海法治频道,Channel Law,上海法治,法制天地,法治天地HD
 浙江公共新闻,浙江公共,浙江公共频道,浙江公共新闻高清
 浙江国际,浙江国际频道,浙江对外传播频道,备用源1:浙江国际,浙江对外传播,Zhejiang International Channel
 浙江少儿,浙江少儿频道,浙江青少频道,浙江少儿高清,备用源1:浙江少儿,浙江青少,Zhejiang Children's Channel
 浙江教科,浙江教育科技频道,备用源1:浙江教科,浙江教育科技,教科影视,浙江影视娱乐频道,浙江教科影视频道,浙江四套,浙江影视娱乐
-浙江教科影视,浙江教科影视
 浙江教育,浙江教育频道
 浙江数码时代,数码时代,Zhejiang Digital Times Channel
-浙江新闻频道,浙江新闻,浙江六套,浙江新闻高清
-浙江民生,浙江民生
+浙江新闻,浙江新闻频道,浙江六套,浙江新闻高清
 浙江民生休闲,民生休闲,民生休闲频道,浙江五套,浙江民生休闲高清,Zhejiang Minsheng Leisure
 浙江经济,浙江经济频道,备用源1:浙江经济,Zhejiang Economic Channel
-浙江经济生活,浙江经济生活
-浙江钱江都市,钱江,钱江都市,浙江钱江频道,钱江频道,钱江都市频道,浙江二套,浙江钱江都市高清,钱江台,浙江钱江
-海峡卫视,海峡卫视高清,福建海峡卫视,海峡卫视频晴,备用源1:海峡卫视,备用源2:海峡卫视,备用源3:海峡卫视
+浙江钱江,浙江钱江都市,钱江,钱江都市,浙江钱江频道,钱江频道,钱江都市频道,浙江二套,浙江钱江都市高清,钱江台
+福建海峡卫视,海峡卫视,海峡卫视高清,海峡卫视频晴,备用源1:海峡卫视,备用源2:海峡卫视,备用源3:海峡卫视
 湖南国际,湖南国际频道,湖南国际高清
 湖南娱乐,湖南娱乐频道,湖南娱乐高清
-湖南快乐垂钓,快乐垂钓
+快乐垂钓,湖南快乐垂钓
 湖南爱晚,湖南爱晚频道,湖南老年频道,湖南老年
 湖南电影,湖南电影频道,潇湘电影频道,潇湘电影
 湖南电视剧,湖南电视剧频道,湖南电视剧高清
@@ -224,17 +205,27 @@ TVBS,tvbs,台湾TVBS,TVBS HD,Tvbs_HD频陆,Tvbs
 睛彩广场舞,qingcaidance
 福建公共,福建公共频道,福建公共高清,福建公共频晴
 福建旅游,福建旅游频道,福建文旅频道,福建旅游高清,福建文旅频晴,福建文旅
-福建电视剧,电视剧,福建电视剧频道,福建影视频道,福建电视剧高清,福建影视
-精彩影视,精彩影视
-耀才财经台,耀才财经,耀才证券财经台,耀才财经频陆
+福建电视剧,福建电视剧频道,福建影视频道,福建电视剧高清,福建影视
+耀才财经,耀才财经台,耀才证券财经台,耀才财经频陆
 辽宁体育,辽宁体育频道,辽视体育
-辽宁北方,辽宁北方
 都市剧场,sitv都市剧场,都市剧场HD,City Theater Channel
-重庆社会与法,重庆社会与法
-陕西农林卫视,陕西农林,中国农林卫视,农林卫视频晴
+农林卫视,陕西农林卫视,陕西农林,中国农林卫视,农林卫视频晴
 陕西秦腔,陕西秦腔频道
 陕西银龄,陕西老年频道,陕西老年
-靖天资讯台,靖天资讯
-黄金翡翠台,香港黄金翡翠台,Golden Jade,黃金翡翠台,GoldenJade
+靖天资讯,靖天资讯台
+黃金翡翠台,黄金翡翠台,香港黄金翡翠台,Golden Jade,GoldenJade,黄金翡翠
 
 BTV纪实,北京纪实科教,北京纪实,北京纪实高清,BTV纪实科教
+
+# 补充港澳台及地方频道别名
+鳳凰香港,凤凰香港,凤凰香港台,凤凰香港高清,Phoenix Hong Kong Channel,Phoenix Hong Kong Channel (Chinese)
+千禧經典台(HK),千禧经典台,千禧经典,TVB千禧经典
+Now华剧,Now 华剧台,Now 华剧台(多音轨),Now华剧台
+翡翠综合台(北美),翡翠综合,翡翠綜合
+翡翠剧集台(北美),翡翠剧集,TVB翡翠剧集,翡翠劇集
+无线新闻台(北美),无线新闻台,无线新闻,TVB无线新闻,TVB無線新聞,無線新聞台
+東森新聞,东森新闻,东森新闻台,東森新聞台,东森新闻51频道24小时直播,EBC东森新闻51频道24小时线上直播
+明珠剧集台(北美),明珠剧集,TVB明珠剧集,明珠劇集
+Channel 5 HD,Channel 5,CH5,CHANNEL 5 SG
+無線衛星新聞台,无线卫星新闻,无线卫星新闻台
+四川峨眉电影,峨眉电影,峨眉电影频道
