@@ -39,6 +39,8 @@ raw.githubusercontent.com/ChiSheng9/iptv
 jdshipin.com
 live.catvod.com
 live.corusdigitaldev.com
+8.138.7.223
+39.165.150.207
 
 # 电台或404
 zby.lskk.top
